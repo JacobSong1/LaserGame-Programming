@@ -1,0 +1,16 @@
+Library/
+Temp/
+Logs/
+UserSettings/
+Builds/
+Build/
+obj/
+*.csproj
+*.sln
+*.suo
+*.user
+.vsconfig
+*.pidb
+*.pdb
+*.mdb
+.DS_Store
